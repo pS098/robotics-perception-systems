@@ -1,0 +1,38 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# AI-Powered Robotics Perception System — Dependencies
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Core computer vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# YOLOv8
+ultralytics>=8.0.0
+
+# Tracking (Kalman filter)
+filterpy>=1.4.5
+scipy>=1.10.0
+
+# Optional: appearance embedding for full DeepSORT
+# torch-reid  # install separately if needed
+
+# Optional: ONNX export/inference
+# onnx>=1.14.0
+# onnxruntime>=1.15.0        # CPU
+# onnxruntime-gpu>=1.15.0   # CUDA
+
+# Optional: TensorRT (install via NVIDIA wheel)
+# tensorrt>=8.6.0
+
+# Pose estimation / hands
+mediapipe>=0.10.0
+
+# Plotting / dashboard (non-ROS visualisation)
+matplotlib>=3.7.0
+
+# ROS2 is NOT pip-installable — install separately:
+#   sudo apt install ros-humble-desktop ros-humble-cv-bridge
